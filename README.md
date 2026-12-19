@@ -15,6 +15,8 @@
 - 回答は `fputcsv` で CSV に保存し、`fgetcsv` で1行ずつ配列として読み込んで表にしています。理由の欄にカンマが入っても、列がずれないようにしています。
 - 表示するときは `htmlspecialchars` を使い、XSS（悪意あるスクリプトの埋め込み）を防いでいます。
 - 回答データ（data.csv）は `.gitignore` で GitHub に上げないようにしました。
+- PHP で CSV を読み込んで行きたい場所ごとの人数を数え、`json_encode` で JavaScript に渡し、Chart.js でランキングのグラフにしています（PHP がデータを用意し、JavaScript が見せる役割分担）。
+- `data` フォルダに `.htaccess`（Require all denied）を置き、回答データの CSV を URL から直接見られないようにしました。
 
 ## 【4】次回トライしたいこと
 
