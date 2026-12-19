@@ -17,6 +17,9 @@
 - 回答データ（data.csv）は `.gitignore` で GitHub に上げないようにしました。
 - PHP で CSV を読み込んで行きたい場所ごとの人数を数え、`json_encode` で JavaScript に渡し、Chart.js でランキングのグラフにしています（PHP がデータを用意し、JavaScript が見せる役割分担）。
 - `data` フォルダに `.htaccess`（Require all denied）を置き、回答データの CSV を URL から直接見られないようにしました。
+- PHP で CSV を読み込んで行きたい場所ごとの人数を数え、`json_encode` で JavaScript に渡し、Chart.js でランキングのグラフにしています（PHP がデータを用意し、JavaScript が見せる役割分担）。
+- `data` フォルダに `.htaccess`（Require all denied）を置き、回答データの CSV を URL から直接見られないようにしました。
+- `date_default_timezone_set('Asia/Tokyo')` で、Mac の XAMPP でもさくらのサーバーでも、回答の日時が日本時間で記録されるようにしました。
 
 ## 【4】次回トライしたいこと
 

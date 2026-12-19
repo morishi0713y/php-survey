@@ -1,4 +1,5 @@
 <?php
+date_default_timezone_set('Asia/Tokyo');
 // ① 送られたデータを受け取る
 $name = $_POST['name'];
 $country = $_POST['country'];
